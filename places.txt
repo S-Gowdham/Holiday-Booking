@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Holiday Travel Website</title>
+  <style>
+    .place {
+      margin-bottom: 20px;
+      padding: 20px;
+      background-color: #ABEBC6 ;
+      border-radius: 10px;
+    }
+
+    .place h2 {
+      color: red;
+      margin-top: 0;
+      font-weight: bold;
+    }
+
+    .place p {
+      color: #2E4053;
+      font-size:23px;
+    }
+  </style>
+</head>
+<body>
+  <div class="place">
+    <h2>Beach Paradise</h2>
+    <p>Enjoy sun, sand, and surf in this tropical getaway. The crystal-clear waters and palm-lined beaches will leave you refreshed and rejuvenated.</p>
+  </div>
+  <div class="place">
+    <h2>Mountain Retreat</h2>
+    <p>Escape to the serene mountains and breathe in the fresh air. Hiking trails, stunning views, and cozy cabins await you in this nature lover's paradise.</p>
+  </div>
+  <div class="place">
+    <h2>City Exploration</h2>
+    <p>Experience the vibrant energy of the city. From bustling markets to iconic landmarks, there's always something exciting happening in this urban playground.</p>
+  </div>
+  <div class="place">
+    <h2>Island Getaway</h2>
+    <p>Unwind on a secluded island surrounded by turquoise waters. Relax on pristine beaches, indulge in water sports, and savor the local cuisine.</p>
+  </div>
+  <div class="place">
+    <h2>Historic Town</h2>
+    <p>Step back in time and immerse yourself in rich history. Explore ancient ruins, stroll through charming streets, and discover hidden gems in this historical gem.</p>
+  </div>
+  <div class="place">
+    <h2>Adventure Hub</h2>
+    <p>Get your adrenaline pumping in this adventure lover's paradise. From thrilling activities like bungee jumping to trekking through rugged terrains, there's no shortage of excitement.</p>
+  </div>
+  <div class="place">
+    <h2>Wildlife Safari</h2>
+    <p>Embark on an unforgettable journey through lush forests and encounter magnificent wildlife. Spot rare species and create lifelong memories in this natural wonderland.</p>
+  </div>
+  <div class="place">
+    <h2>Desert Oasis</h2>
+    <p>Experience the allure of the desert with its vast golden dunes. Take a camel ride, camp under the starry sky, and witness breathtaking sunsets in this enchanting landscape.</p>
+  </div>
+  <div class="place">
+    <h2>Ski Resort</h2>
+    <p>Hit the slopes and enjoy thrilling winter sports in this snowy wonderland. From skiing to snowboarding, the adrenaline rush and stunning mountain views await you.</p>
+  </div>
+  <div class="place">
+    <h2>Cultural Haven</h2>
+    <p>Immerse yourself in a melting pot of cultures. Explore museums, savor diverse cuisine, and engage with welcoming locals in this vibrant cultural hub.</p>
+  </div>
+</body>
+</html>

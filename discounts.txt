@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Discounts - Travel Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    h1 {
+      color: #333;
+    }
+    
+    .discount-card {
+      background-color: #fff;
+      border-radius: 5px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    
+    .discount-card h2 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+    
+    .discount-card p {
+      color: #777;
+      margin-bottom: 5px;
+    }
+    
+    .discount-card .code {
+      color: #00aaff;
+      font-weight: bold;
+    }
+    
+    .discount-card .description {
+      color: #555;
+    }
+    
+    .discount-card .expiry {
+      color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <h1>Discounts</h1>
+  
+  <div class="discount-card">
+    <h2>Summer Sale</h2>
+    <p>Use the code <span class="code">SUMMER2023</span> to get 15% off on all summer bookings.</p>
+    <p class="description">Book your dream vacation today and enjoy the sun and sand!</p>
+    <p class="expiry">Expires on July 31, 2023.</p>
+  </div>
+  
+  <div class="discount-card">
+    <h2>Early Bird Special</h2>
+    <p>Plan ahead and book your trip at least 3 months in advance to get 10% off.</p>
+    <p class="description">Don't miss out on this great deal!</p>
+    <p class="expiry">No expiry date.</p>
+  </div>
+  
+  <div class="discount-card">
+    <h2>Weekend Getaway</h2>
+    <p>Get a special discount of 20% off on weekend trips to select destinations.</p>
+    <p class="description">Escape the daily grind and explore new places!</p>
+    <p class="expiry">Expires on December 31, 2023.</p>
+  </div>
+</body>
+</html>
